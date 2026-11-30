@@ -206,7 +206,7 @@
         <img src="https://avatars2.githubusercontent.com/u/213380729" width="100px;" alt="kim-benedict"/>
       </a>
       <br />
-      <a href="https://github.com/kim-benedict">김태현</a>
+      <a href="https://github.com/kim-benedict">kth</a>
     </td>
     <td align="center">
       <a href="https://github.com/rnlsrnlsdl">
